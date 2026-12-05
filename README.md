@@ -45,3 +45,16 @@ Shabd Vyas — AI Engineer
 - Website: https://shabdvyas.in
 - LinkedIn: https://www.linkedin.com/in/shabdvyas
 - Instagram: https://www.instagram.com/shabdvyas.in
+
+
+## Usage examples
+
+Try these commands after starting the assistant:
+
+```
+You: help
+You: summarise: Artificial intelligence is transforming how people work, learn and create. It helps automate tasks, analyse data and build smarter tools.
+You: prompt explain: What is machine learning?
+You: calc: 120 / 4 + 15
+You: quit
+```
